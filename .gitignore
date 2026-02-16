@@ -1,0 +1,7 @@
+# Airflow runtime stuff (don't commit)
+logs/
+__pycache__/
+*.pyc
+
+# env secrets
+.env
